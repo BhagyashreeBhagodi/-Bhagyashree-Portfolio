@@ -52,7 +52,7 @@ h1 span, h2 span { color: var(--purple); }
 .code-top small { margin-left: auto; font-size: .68rem; }
 .code-content { padding: 25px 27px 22px; color: #e1e7f5; font: .83rem/2 "Consolas", monospace; }
 .code-content p { margin: 0; }.indent { padding-left: 22px; }.indent2 { padding-left: 44px; }
-.code-purple { color: #c7a7ff; }.code-yellow { color: #f4d27b; }.code-green { color: #9fe0b8; }.code-orange { color: #ffae87; }.code-muted { color: #74819d; }
+.code-purple { color: crimson; }.code-yellow { color: #f4d27b; }.code-green { color: #9fe0b8; }.code-orange { color: #ffae87; }.code-muted { color: #74819d; }
 .code-footer { display: flex; justify-content: space-between; padding: 12px 20px; background: #19243c; color: #9aa8c2; font-size: .65rem; }
 .floating-tag { position: absolute; z-index: 3; background: white; padding: 10px 16px; border: 1px solid #eceaf8; border-radius: 10px; box-shadow: 0 10px 25px rgba(30,35,75,.1); font-size: .78rem; font-weight: 800; }
 .tag-java { top: 25px; left: 5px; color: #a56b2a; }.tag-sql { right: -2px; top: 105px; color: #4274b9; }.tag-web { bottom: 22px; left: 15px; color: var(--purple); }
